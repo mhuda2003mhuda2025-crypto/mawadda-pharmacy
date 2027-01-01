@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mawadda-pharmacy-v2-2027-b5-shell';
+const CACHE_NAME = 'mawadda-pharmacy-v3-2027-shell';
 const SHELL_ASSETS = [
   './',
   './index.html',
